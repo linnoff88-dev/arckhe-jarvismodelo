@@ -1,10 +1,10 @@
-[![arckhe-jarvismodelo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jarvismodelo/)
+[![arckhe-jarvismodelo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jarvismodelo/guia/index.html)
 
 # Jarvis Modelo — JEV decide antes do cérebro responder
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[Guia de uso](https://linnoff88-dev.github.io/arckhe-jarvismodelo/guia/) · [Jarvis v7 com interface](https://linnoff88-dev.github.io/arckhe-jarvismodelo/guia/)
+[Guia de uso](https://linnoff88-dev.github.io/arckhe-jarvismodelo/guia/index.html) · [Jarvis v7 com interface](https://linnoff88-dev.github.io/arckhe-jarvismodelo/guia/index.html)
 
 Base reutilizável para construir assistentes pessoais, de trabalho, estudo ou atendimento.
 O destaque é o **JEV Reflex real via OpenRouter**: cinco decisões estruturadas antes do
