@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[User guide](https://linnoff88-dev.github.io/arckhe-/guia/en/) · [Jarvis v7 with interface](https://linnoff88-dev.github.io/arckhe-/guia/)
+[User guide](https://linnoff88-dev.github.io/arckhe-jarvismodelo/guia/en/) · [Jarvis v7 with interface](https://linnoff88-dev.github.io/arckhe-jarvismodelo/guia/)
 
 Reusable foundation for building personal, work, study, or customer service assistants.
 The highlight is **real JEV Reflex via OpenRouter**: five structured decisions before
@@ -12,7 +12,7 @@ Version **0.1.0**, Node **24**, no external runtime dependencies. MIT-licensed c
 ## Run
 
 ```bash
-git clone https://github.com/linnoff88-dev/jarvismodelo.git
+git clone https://github.com/linnoff88-dev/arckhe-jarvismodelo.git
 cd jarvismodelo
 npm test
 npm run demo

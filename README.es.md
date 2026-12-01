@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[Guía de uso](https://linnoff88-dev.github.io/arckhe-/guia/es/) · [Jarvis v7 con interfaz](https://linnoff88-dev.github.io/arckhe-/guia/)
+[Guía de uso](https://linnoff88-dev.github.io/arckhe-jarvismodelo/guia/es/) · [Jarvis v7 con interfaz](https://linnoff88-dev.github.io/arckhe-jarvismodelo/guia/)
 
 Base reutilizable para construir asistentes personales, de trabajo, estudio o atención.
 Lo destacado es el **JEV Reflex real vía OpenRouter**: cinco decisiones estructuradas antes de la
@@ -12,7 +12,7 @@ Versión **0.1.0**, Node **24**, sin dependencias externas en tiempo de ejecuci�
 ## Ejecutar
 
 ```bash
-git clone https://github.com/linnoff88-dev/jarvismodelo.git
+git clone https://github.com/linnoff88-dev/arckhe-jarvismodelo.git
 cd jarvismodelo
 npm test
 npm run demo
